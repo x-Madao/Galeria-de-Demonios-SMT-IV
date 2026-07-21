@@ -1,0 +1,108 @@
+{
+    "tarjeta":{
+        "raza":"Raza",
+        "detalles":"Ver detalles"
+    },
+
+    "filtros":{
+        "barra-busqueda":"Filtrar por nombre",
+        "placeholder":"Buscar por Nombre",
+        "filtro-raza":"Filtrar por raza",
+        "seleccion-raza":"Seleccionar",
+        "ver-obtenidos":"Ver obtenidos",
+        "ver-pendientes":"Ver pendientes",
+        "anular-filtros":"Anular filtros"
+    },
+
+    "footer":{
+        "hecho-por":"Hecho por"
+    },
+
+    "paginacion":{
+        "pagina":"Pagina",
+        "de":"de"
+    },
+
+    "navbar":{
+        "obtenidos":"Obtenidos",
+        "de":"de",
+        "inicio":"Inicio",
+        "registrarse":"Registrarse",
+        "ingresar":"Ingresar",
+        "mi-perfil":"Mi perfil",
+        "desloguear":"Cerrar sesion"
+    },
+
+    "notfound":{
+        "pagina-no-encontrada":"Página no encontrada",
+        "url-invalida":"La URL que ingresaste no existe.",
+        "volver-inicio":"Volver al inicio"
+    },
+
+    "formulario":{
+        "campos-obligatorios":"⚠ Complete todos los campos obligatorios ⚠",
+        "bienvenida":"Bienvenido {{nombre}}",
+        "regreso":"Bienvenido de vuelta {{nombre}}",
+        "jackfrost-registro":"Hora de registrarse!",
+        "jackfrost-regreso":"Bienvenido de vuelta!",
+        "registrarse":"Registrarse",
+        "iniciar-sesion":"Iniciar sesion",
+        "nombre":"Nombre",
+        "email":"Email",
+        "contrasenia":"Contraseña",
+        "enviar":"Enviar"
+    },
+
+    "home":{
+        "requiere-iniciar":"⚠ Se requiere un inicio de sesion ⚠",
+        "demonio-agregado":"🔥 {{nombre}} agregado a la lista",
+        "demonio-quitado":"🗑️ {{nombre}} quitado de la lista",
+        "no-hay-elementos":"No hay elementos"
+    },
+
+    "info-user":{
+        "no-hay-cambios":"No hay cambios para guardar",
+        "datos-actualizados":"Datos actualizados!",
+        "password-actualizada":"Password actualizada!",
+        "usuario":"Usuario",
+        "email":"Email",
+        "total-completado":"Total completado",
+        "ultimos-obtenidos":"Ultimos obtenidos",
+        "obtenidos-raza":"Obtenidos por raza",
+        "editar-perfil":"Editar Perfil",
+        "cambiar-contrasenia":"Cambiar Contraseña",
+        "nombre":"Nombre",
+        "guardar":"Guardar",
+        "cancelar":"Cancelar",
+        "contrasenia-actual":"Contraseña actual",
+        "contrasenia-nueva":"Contraseña nueva",
+        "boton-borrar-cuenta":"Borrar Cuenta",
+        "boton-confirmar":"Confirmar"
+    },
+
+    "errores": {
+        "nombre-min": "⚠ El nombre debe tener al menos 3 caracteres ⚠",
+        "nombre-max": "⚠ El nombre puede tener 20 caracteres como maximo ⚠",
+        "nombre-requerido": "⚠ El nombre es obligatorio ⚠",
+        "nombre-caracteres": "⚠ El nombre solo puede contener letras y números ⚠",
+
+        "email-invalido": "⚠ El email ingresado no es válido ⚠",
+        "email-requerido": "⚠ El email es obligatorio ⚠",
+
+        "password-min":"⚠ La contraseña debe tener al menos 6 caracteres ⚠",
+        "password-max":"⚠ La contraseña debe ser de 20 digitos como maximo ⚠",
+        "password-requerido":"⚠ El campo contraseña es obligatorio ⚠",
+        
+        "email-password-incorrectos":"⚠ El email o la contraseña ingresada son incorrectos ⚠",
+        "nombre-no-disponible":"⚠ El nombre ingresado no esta disponible ⚠",
+        "email-en-uso":"⚠ El email ingresado ya esta en uso ⚠",
+        "password-incorrecta":"⚠ Password incorrecta ⚠",
+
+        "demonio-inexistente":"⚠ No existe el demonio seleccionado ⚠",
+        "demonio-existe":"⚠ Ya tenes este demonio ⚠"
+    },
+
+    "mensajes":{
+        "usuario-eliminado":"💀 Cuenta eliminada! 💀"
+    }
+}

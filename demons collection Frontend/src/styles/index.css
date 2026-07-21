@@ -1,0 +1,450 @@
+@font-face {
+  font-family: 'Cinzel';
+  src: url('../fonts/Cinzel.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Cinzel-Bold';
+  src: url('../fonts/static/Cinzel-Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+html{
+  background-color: rgb(50, 50, 50);
+}
+
+html,body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body {
+  min-height: 100vh;
+  background-image: url('../Fondos/fondo.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: 'Cinzel', serif;
+}
+
+.tarjeta:hover, .btn:hover, .b-letras:hover, .btn-cancelar:hover, .vacio, .btn-obtenido button:hover, .toast, .b-letras.activada, .btn-obtenido button.activo{
+  box-shadow: 
+    0 0 5px #ff1100,
+    0 0 10px #ff1100,
+    0 0 20px #ff1100;
+}
+
+.nombre, h2, .btn-fusiones:hover .link_fusiones, .f-raza label, .obtenidos, .barra-busqueda label, .nro-pag p, .vacio, .toast{
+  text-shadow:
+  0 0 5px #ff1100,
+  0 0 10px #ff1100,
+  0 0 20px #ff1100
+}
+
+.tarjeta:hover .nombre, .btn:hover, .f-raza label, .obtenidos,.barra-busqueda label, .b-letras:hover, .nro-pag p, .btn-obtenido button:hover, .b-letras.activada, .btn-obtenido button.activo{
+  color: aliceblue;
+}
+
+.nombre, h2, .btn, .link_fusiones, .link_fusiones:visited, .vacio, .nro-pag{
+  color: black
+}
+
+.btn, .btn-fusiones, .b-letras, .vacio, .btn-obtenido button{
+  border-radius: 5px; 
+}
+
+.btn:hover, .btn-fusiones:hover .link_fusiones, .b-letras:hover, .btn-aceptar:hover, .btn-cancelar:hover, .btn-obtenido button:hover, .b-letras.activada, .btn-obtenido button.activo{
+  cursor: pointer;
+}
+
+button{
+  font-family: inherit;
+  transform: translateY(0);
+  transition: all 0.1s ease;
+}
+
+button:hover {
+  transform: translateY(1px);
+}
+
+button:active {
+  transform: translateY(2px);
+}
+
+img{
+  width: 100%;
+  height: auto;
+}
+
+.contenedor{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  background-color: rgba(220, 220, 220, 0.3);
+  border-radius: 15px;
+  width: calc(100% - 40px);
+  box-sizing: border-box;
+  box-shadow: 
+  0 0 3px #ff0000,
+  0 0 8px #1500ff,
+  0 0 15px rgba(234, 234, 229, 0.6);
+  max-width: 1500px;
+  margin: 10px auto;
+  padding: 10px;
+  place-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+.tarjeta{
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 5px;
+  margin: 0 auto;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.tarjeta:hover{
+  background-color: rgba(255, 255, 255, 0.168);
+  color: rgba(0, 0, 255, 0.366);
+}
+
+.nombre, h2{
+  font-size: 1.2rem;
+}
+
+p{
+  margin: 5px;
+}
+
+.btn{
+  background-color: rgba(240, 248, 255, 0.51);
+  margin: 10px;
+}
+
+.btn:hover{
+  background-color: rgba(240, 248, 255, 0.124);
+}
+
+.link_fusiones{
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.btn-fusiones{
+  background-color: rgba(255, 255, 255, 0.168);
+}
+
+.btn-fusiones:hover .link_fusiones{
+  color: rgba(240, 248, 255, 0.732);
+}
+
+.f-raza{
+  margin: 10px;
+}
+
+.f-raza select{
+  margin: 3px;
+  color: rgba(255, 255, 255, 0.727);
+}
+
+.f-raza label, .obtenidos,.barra-busqueda label{
+  font-size: 20px;
+  font-family: 'Cinzel', serif;
+}
+
+.f-letras{
+  display: grid;
+  grid-template-columns: repeat(26, 1fr);
+  gap: 2px;
+  margin: 5px;
+}
+
+.b-letras{
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.b-letras:hover{
+  background-color: #ff11009e;
+}
+
+.nro-pag{
+  display: flex;
+  justify-content: center;
+  width: fit-content;
+  margin: 0 auto;
+  margin-bottom: 15px;
+  background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)) padding-box,
+  linear-gradient(45deg, #fdfbfa9f, #06000cc7) border-box;
+  border-style: double;
+  border-radius: 10px;
+}
+
+.nro-pag p{
+  font-weight: bold;
+}
+
+.inp-pag{
+  width: 16px;
+  border-radius: 6px;
+  background-color: rgba(240, 248, 255, 0.59);
+  font-weight: bold;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.btn-aceptar,.btn-cancelar{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 40px;
+  border-radius: 50px;
+}
+
+.btn-aceptar,.btn-cancelar,.btn-fusiones{
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-aceptar{
+  background-color: rgba(0, 128, 0, 0.713);
+}
+
+.btn-cancelar{
+  background-color: rgba(128, 0, 0, 0.765);
+}
+
+.btn-aceptar img, .btn-cancelar img{
+  height: 20px;
+  width: 20px;
+}
+
+.btn-aceptar:hover{
+  background-color: rgba(0, 128, 0, 0.513);
+  box-shadow: 
+    0 0 5px #04ff00,
+    0 0 10px #04ff00,
+    0 0 20px #04ff00;
+}
+
+.btn-cancelar:hover{
+  background-color: rgba(128, 0, 0, 0.543);
+}
+
+.vacio{
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  margin: 15px;
+  border: 2px solid black;
+  font-weight: bold;
+  font-size: 3rem;
+  background-color: rgba(255, 0, 0, 0.194);
+}
+
+.seccion-filtros{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.barra-busqueda{
+  margin: 10px;
+}
+
+.barra-busqueda input{
+  margin: 3px;
+  padding: 8px;
+  max-width: 200px;
+  background-color: rgba(159, 76, 76, 0.745);
+  color: rgba(255, 255, 255, 0.814);
+}
+
+.barra-busqueda input::placeholder{
+  color: rgba(255, 255, 255, 0.608)
+}
+
+.btn-obtenido{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-left: auto;
+  margin-right: 10px;
+}
+
+.btn-obtenido button{
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+  background: rgba(255, 255, 255, 0.65);
+  height: 30px;
+}
+
+.btn-obtenido button:hover{
+  background-color: #ff11009e;
+}
+
+select {
+  padding: 7px;
+  border-radius: 8px;
+  border: 1px solid #888;
+  font-size: 16px;
+  background-color: rgba(159, 76, 76, 0.745);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.footer{
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.35);
+  height: 30px;
+  font-size: 20px;
+  margin-top: auto;
+  padding: 10px;
+}
+
+.app{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-error{
+  border: 2px solid #ff1500;
+}
+
+.toast {
+  font-family: 'Cinzel', serif;
+  position: fixed;
+  top: 80px;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: rgba(128, 0, 0, 0.9);
+  color: white;
+  font-size: 20px;
+  opacity: 0;
+  transform: translateY(-15px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 9999;
+}
+
+.toast.visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.b-letras.activada{
+  background-color: #ff11009e;
+}
+
+.btn-obtenido button.activo{
+  background-color: #ff11009e;
+}
+
+.banderas{
+  height: 50px;
+  width: 50px;
+}
+
+@media (max-width: 1230px){
+  .obtenidos,.f-raza label,.barra-busqueda label{
+    font-size: 15px;
+  }
+}
+
+@media (max-width:730px){
+  .b-letras{
+    flex: 0 0 auto
+  }
+
+  .f-letras{
+    display: flex;
+    grid-template-columns: none;
+    overflow-x:scroll;
+    gap: 2px;
+    margin: 5px;
+  }
+
+  .f-letras::-webkit-scrollbar {
+    height: 5px;
+  }
+
+  .f-letras::-webkit-scrollbar-track {
+    background: #111;
+    border-radius: 10px;
+  }
+
+  .f-letras::-webkit-scrollbar-thumb {
+    background: rgba(138, 43, 226, 0.5);
+    border-radius: 999px;
+  }
+
+  .f-letras::-webkit-scrollbar-thumb:hover {
+    background: #9d5cff;
+  }
+}
+
+@media (max-width: 1200px) {
+  .nombre,.link_fusiones{
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 1050px){
+  .contenedor{
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 850px){
+  .nombre,.link_fusiones{
+    font-size: 0.8rem;
+  }
+  
+  .contenedor{
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+@media (max-width: 570px){
+  .contenedor{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .btn-obtenido button{
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 420px){
+  .nombre,.link_fusiones{
+    font-size: 0.6rem;
+  }
+  .btn-cancelar,.btn-aceptar{
+    height: 30px;
+    width: 30px;
+  }
+
+  .btn-obtenido button{
+    font-size: 9px;
+  }
+  
+  .numeros{
+    display: none;
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "tarjeta": {
+    "raza": "種族",
+    "detalles": "詳細を見る"
+  },
+
+  "filtros": {
+    "barra-busqueda": "名前で検索",
+    "placeholder":"名前で検索",
+    "filtro-raza": "種族で絞り込む",
+    "seleccion-raza": "選択",
+    "ver-obtenidos": "入手済みを表示",
+    "ver-pendientes": "未入手を表示",
+    "anular-filtros": "フィルターを解除"
+  },
+
+  "footer": {
+    "hecho-por": "制作"
+  },
+
+  "paginacion": {
+    "pagina": "ページ",
+    "de": "/"
+  },
+
+  "navbar": {
+    "obtenidos": "入手済み",
+    "de": "/",
+    "inicio": "ホーム",
+    "registrarse": "新規登録",
+    "ingresar": "ログイン",
+    "mi-perfil": "マイプロフィール",
+    "desloguear": "ログアウト"
+  },
+
+  "notfound": {
+    "pagina-no-encontrada": "ページが見つかりません",
+    "url-invalida": "入力したURLは存在しません。",
+    "volver-inicio": "ホームへ戻る"
+  },
+
+  "formulario": {
+    "campos-obligatorios": "⚠ 必須項目を入力してください ⚠",
+    "bienvenida": "ようこそ、{{nombre}}さん",
+    "regreso": "おかえりなさい、{{nombre}}さん",
+    "jackfrost-registro": "登録しましょう！",
+    "jackfrost-regreso": "おかえりなさい！",
+    "registrarse": "新規登録",
+    "iniciar-sesion": "ログイン",
+    "nombre": "ユーザー名",
+    "email":"メールアドレス",
+    "contrasenia": "パスワード",
+    "enviar": "送信"
+  },
+
+  "home": {
+    "requiere-iniciar": "⚠ ログインが必要です ⚠",
+    "demonio-agregado": "🔥 {{nombre}} をリストに追加しました",
+    "demonio-quitado": "🗑️ {{nombre}} をリストから削除しました",
+    "no-hay-elementos": "項目がありません"
+  },
+
+  "info-user": {
+    "no-hay-cambios": "保存する変更はありません",
+    "datos-actualizados": "プロフィールを更新しました！",
+    "password-actualizada": "パスワードを更新しました！",
+    "usuario": "ユーザー",
+    "email":"メールアドレス",
+    "total-completado": "達成率",
+    "ultimos-obtenidos": "最近入手した悪魔",
+    "obtenidos-raza": "種族ごとの入手状況",
+    "editar-perfil": "プロフィールを編集",
+    "cambiar-contrasenia": "パスワードを変更",
+    "nombre": "ユーザー名",
+    "guardar": "保存",
+    "cancelar": "キャンセル",
+    "contrasenia-actual": "現在のパスワード",
+    "contrasenia-nueva": "新しいパスワード",
+    "boton-borrar-cuenta": "アカウントを削除",
+    "boton-confirmar": "確認"
+  },
+
+  "errores": {
+    "nombre-min": "⚠ 名前は3文字以上で入力してください ⚠",
+    "nombre-max": "⚠ 名前は20文字以内で入力してください ⚠",
+    "nombre-requerido": "⚠ 名前は必須です ⚠",
+    "nombre-caracteres": "⚠ 名前には英字と数字のみ使用できます ⚠",
+
+    "email-invalido": "⚠ 入力されたメールアドレスは無効です ⚠",
+    "email-requerido": "⚠ メールアドレスは必須です ⚠",
+
+    "password-min": "⚠ パスワードは6文字以上で入力してください ⚠",
+    "password-max": "⚠ パスワードは20文字以内で入力してください ⚠",
+    "password-requerido": "⚠ パスワードは必須です ⚠",
+
+    "email-password-incorrectos": "⚠ メールアドレスまたはパスワードが正しくありません ⚠",
+    "nombre-no-disponible": "⚠ このユーザー名は使用できません ⚠",
+    "email-en-uso": "⚠ このメールアドレスは既に使用されています ⚠",
+    "password-incorrecta": "⚠ パスワードが正しくありません ⚠",
+
+    "demonio-inexistente": "⚠ 選択した悪魔は存在しません ⚠",
+    "demonio-existe": "⚠ この悪魔は既に所持しています ⚠"
+  },
+
+  "mensajes": {
+    "usuario-eliminado": "💀 アカウントを削除しました！ 💀"
+  }
+}

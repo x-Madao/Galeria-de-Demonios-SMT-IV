@@ -1,0 +1,45 @@
+.not-found{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 2rem;
+    gap: 10px;
+}
+
+.descripcion-error, .titulo-error, .boton-error{
+    color: aliceblue;
+}
+
+.imagen-error{
+    height: 500px;
+    width: 500px ;
+}
+
+.boton-error{
+    background-color:rgba(255, 0, 0, 0.327);
+    font-size: 2rem;
+    height: 50px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.boton-error:hover{
+   background-color:rgba(255, 0, 0, 0.552);
+   box-shadow:
+    0 0 5px #ff1100,
+    0 0 10px #ff1100,
+    0 0 20px #ff1100
+}
+
+@media(max-width:560px){
+    .not-found, .boton-error{
+        font-size: 1rem;
+    }
+
+    .imagen-error{
+        width: 300px;
+        height: 300px;
+    }
+
+
+}

@@ -1,0 +1,108 @@
+{
+    "tarjeta":{
+        "raza":"Race",
+        "detalles":"View Details"
+    },
+
+    "filtros":{
+        "barra-busqueda":"Filter by Name",
+        "placeholder":"Search by Name",
+        "filtro-raza":"Filter by Race",
+        "seleccion-raza":"Select",
+        "ver-obtenidos":"Show Obtained",
+        "ver-pendientes":"Show Missing",
+        "anular-filtros":"Clear Filters"
+    },
+
+    "footer":{
+        "hecho-por":"Created by"
+    },
+
+    "paginacion":{
+        "pagina":"Page",
+        "de":"of"
+    },
+
+    "navbar":{
+        "obtenidos":"Obtained",
+        "de":"of",
+        "inicio":"Home",
+        "registrarse":"Sign Up",
+        "ingresar":"Log In",
+        "mi-perfil":"My Profile",
+        "desloguear":"Log Out"
+    },
+
+    "notfound":{
+        "pagina-no-encontrada":"Page Not Found",
+        "url-invalida":"The URL you entered does not exist.",
+        "volver-inicio":"Back to Home"
+    },
+
+    "formulario":{
+        "campos-obligatorios":"⚠ Plese fill in all required fields ⚠",
+        "bienvenida":"Wellcome, {{nombre}}",
+        "regreso":"Welcome back, {{nombre}}",
+        "jackfrost-registro":"Time to sign up!",
+        "jackfrost-regreso":"Welcome back!",
+        "registrarse":"Sign Up",
+        "iniciar-sesion":"Log In",
+        "nombre":"Username",
+        "email":"Email",
+        "contrasenia":"Password",
+        "enviar":"Submit"
+    },
+
+    "home":{
+        "requiere-iniciar":"⚠ You must be logged in ⚠",
+        "demonio-agregado":"🔥 {{nombre}} added to your list",
+        "demonio-quitado":"🗑️ {{nombre}} removed from your list",
+        "no-hay-elementos":"No items found"
+    },
+
+    "info-user":{
+        "no-hay-cambios":"No changes to save",
+        "datos-actualizados":"Profile updated!",
+        "password-actualizada":"Password updated!",
+        "usuario":"User",
+        "email":"Email",
+        "total-completado":"Progress",
+        "ultimos-obtenidos":"Recently Obtained",
+        "obtenidos-raza":"Obtained by Race",
+        "editar-perfil":"Edit Profile",
+        "cambiar-contrasenia":"Change Password",
+        "nombre":"Username",
+        "guardar":"Save",
+        "cancelar":"Cancel",
+        "contrasenia-actual":"Current Password",
+        "contrasenia-nueva":"New Password",
+        "boton-borrar-cuenta":"Delete Account",
+        "boton-confirmar":"Confirm"
+    },
+
+    "errores": {
+        "nombre-min": "⚠ The name must be at least 3 characters long ⚠",
+        "nombre-max": "⚠ The name can have a maximum of 20 characters ⚠",
+        "nombre-requerido": "⚠ The name is required ⚠",
+        "nombre-caracteres": "⚠ The name can only contain letters and numbers ⚠",
+
+        "email-invalido": "⚠ The entered email is not valid ⚠",
+        "email-requerido": "⚠ The email is required ⚠",
+
+        "password-min": "⚠ The password must be at least 6 characters long ⚠",
+        "password-max": "⚠ The password can have a maximum of 20 characters ⚠",
+        "password-requerido": "⚠ The password field is required ⚠",
+
+        "email-password-incorrectos": "⚠ The email or password you entered is incorrect ⚠",
+        "nombre-no-disponible": "⚠ This username is not available ⚠",
+        "email-en-uso": "⚠ This email address is already in use ⚠",
+        "password-incorrecta": "⚠ Incorrect password ⚠",
+
+        "demonio-inexistente": "⚠ The selected demon does not exist ⚠",
+        "demonio-existe": "⚠ You already have this demon ⚠"
+    },
+
+    "mensajes": {
+        "usuario-eliminado": "💀 Account deleted! 💀"
+    }
+}

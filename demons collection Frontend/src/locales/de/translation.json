@@ -1,0 +1,108 @@
+{
+    "tarjeta": {
+        "raza": "Rasse",
+        "detalles": "Details anzeigen"
+    },
+
+    "filtros": {
+        "barra-busqueda": "Nach Namen filtern",
+        "placeholder":"Nach Namen suchen",
+        "filtro-raza": "Nach Rasse filtern",
+        "seleccion-raza": "Auswählen",
+        "ver-obtenidos": "Erhaltene anzeigen",
+        "ver-pendientes": "Fehlende anzeigen",
+        "anular-filtros": "Filter zurücksetzen"
+    },
+
+    "footer": {
+        "hecho-por": "Erstellt von"
+    },
+
+    "paginacion": {
+        "pagina": "Seite",
+        "de": "von"
+    },
+
+    "navbar": {
+        "obtenidos": "Erhalten",
+        "de": "von",
+        "inicio": "Startseite",
+        "registrarse": "Registrieren",
+        "ingresar": "Anmelden",
+        "mi-perfil": "Mein Profil",
+        "desloguear": "Abmelden"
+    },
+
+    "notfound": {
+        "pagina-no-encontrada": "Seite nicht gefunden",
+        "url-invalida": "Die eingegebene URL existiert nicht.",
+        "volver-inicio": "Zur Startseite"
+    },
+
+    "formulario": {
+        "campos-obligatorios": "⚠ Bitte füllen Sie alle Pflichtfelder aus ⚠",
+        "bienvenida": "Willkommen, {{nombre}}",
+        "regreso": "Willkommen zurück, {{nombre}}",
+        "jackfrost-registro": "Zeit, sich zu registrieren!",
+        "jackfrost-regreso": "Willkommen zurück!",
+        "registrarse": "Registrieren",
+        "iniciar-sesion": "Anmelden",
+        "nombre": "Benutzername",
+        "email":"Email",
+        "contrasenia": "Passwort",
+        "enviar": "Senden"
+    },
+
+    "home": {
+        "requiere-iniciar": "⚠ Anmeldung erforderlich ⚠",
+        "demonio-agregado": "🔥 {{nombre}} wurde deiner Liste hinzugefügt",
+        "demonio-quitado": "🗑️ {{nombre}} wurde aus deiner Liste entfernt",
+        "no-hay-elementos": "Keine Elemente gefunden"
+    },
+
+    "info-user": {
+        "no-hay-cambios": "Keine Änderungen zum Speichern",
+        "datos-actualizados": "Profil aktualisiert!",
+        "password-actualizada": "Passwort aktualisiert!",
+        "usuario": "Benutzer",
+        "email":"Email",
+        "total-completado": "Fortschritt",
+        "ultimos-obtenidos": "Zuletzt erhalten",
+        "obtenidos-raza": "Erhalten nach Rasse",
+        "editar-perfil": "Profil bearbeiten",
+        "cambiar-contrasenia": "Passwort ändern",
+        "nombre": "Benutzername",
+        "guardar": "Speichern",
+        "cancelar": "Abbrechen",
+        "contrasenia-actual": "Aktuelles Passwort",
+        "contrasenia-nueva": "Neues Passwort",
+        "boton-borrar-cuenta": "Konto löschen",
+        "boton-confirmar": "Bestätigen"
+    },
+
+    "errores": {
+        "nombre-min": "⚠ Der Name muss mindestens 3 Zeichen lang sein ⚠",
+        "nombre-max": "⚠ Der Name darf maximal 20 Zeichen enthalten ⚠",
+        "nombre-requerido": "⚠ Der Name ist erforderlich ⚠",
+        "nombre-caracteres": "⚠ Der Name darf nur Buchstaben und Zahlen enthalten ⚠",
+
+        "email-invalido": "⚠ Die eingegebene E-Mail-Adresse ist ungültig ⚠",
+        "email-requerido": "⚠ Die E-Mail-Adresse ist erforderlich ⚠",
+
+        "password-min": "⚠ Das Passwort muss mindestens 6 Zeichen lang sein ⚠",
+        "password-max": "⚠ Das Passwort darf maximal 20 Zeichen enthalten ⚠",
+        "password-requerido": "⚠ Das Passwortfeld ist erforderlich ⚠",
+
+        "email-password-incorrectos": "⚠ Die eingegebene E-Mail-Adresse oder das Passwort ist falsch ⚠",
+        "nombre-no-disponible": "⚠ Dieser Benutzername ist nicht verfügbar ⚠",
+        "email-en-uso": "⚠ Diese E-Mail-Adresse wird bereits verwendet ⚠",
+        "password-incorrecta": "⚠ Falsches Passwort ⚠",
+
+        "demonio-inexistente": "⚠ Der ausgewählte Dämon existiert nicht ⚠",
+        "demonio-existe": "⚠ Du besitzt diesen Dämon bereits ⚠"
+    },
+
+    "mensajes": {
+        "usuario-eliminado": "💀 Konto gelöscht! 💀"
+    }
+}

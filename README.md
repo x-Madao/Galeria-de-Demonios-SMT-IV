@@ -5,7 +5,7 @@
 ## Descripción
 Demonic Compendium es una aplicación web inspirada en el videojuego Shin Megami Tensei IV que permite consultar el compendio de demonios, administrar una colección personal y gestionar una cuenta de usuario.
 
-## **Características**
+## Características
 
 Algunas de sus de funcionalidades incluyen:
 
@@ -38,7 +38,7 @@ Backend
 - Node.js
 - Express
 - Sequelize
-- SQLite
+- PostgreSQL
 - Joi
 
 ## Instalación
@@ -69,6 +69,7 @@ cd '.\demons collection Frontend\'
 npm install
 npm run dev
 ```
+La pagina se ejecuta en la URL: http://localhost:5173/
 
 ## API
 

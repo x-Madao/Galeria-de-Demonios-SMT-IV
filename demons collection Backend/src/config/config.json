@@ -1,12 +1,9 @@
 {
   "development": {
-    "username": "root",
-    "password": null,
-    "database": "database_development",
-    "storage": "./data/data.sqlite",
-    "dialect": "sqlite"
+    "use_env_variable": "DATABASE_URL",
+    "dialect": "postgres"
   },
-  "test": {
+  "test": { 
     "username": "root",
     "password": null,
     "database": "database_test",

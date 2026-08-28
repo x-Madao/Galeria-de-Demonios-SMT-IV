@@ -1,13 +1,13 @@
 @font-face {
   font-family: 'Cinzel';
-  src: url('../fonts/Cinzel.ttf') format('truetype');
+  src: url('/fonts/Cinzel.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: 'Cinzel-Bold';
-  src: url('../fonts/static/Cinzel-Bold.ttf') format('truetype');
+  src: url('/fonts/static/Cinzel-Bold.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }

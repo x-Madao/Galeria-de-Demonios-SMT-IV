@@ -1,4 +1,4 @@
-const URL = import.meta.env.VITE_API_URL;
+const URL = import.meta.env.VITE_API_URL.replace(/\/+$/, "");
 
 export async function login(usuario) {
 

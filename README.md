@@ -81,6 +81,18 @@ La pagina se ejecuta en la URL: http://localhost:5173/
 | PATCH  | `/users/:id`   | Actualización de usuario       |
 | DELETE | `/users/:id`   | Eliminación de usuario         |
 
+## Despliegue
+
+La API se ejecuta como una Neon Function y usa PostgreSQL del branch `production`.
+Desde la carpeta del backend, ejecuta `neon deploy` para desplegarla. La URL se
+puede consultar con `neon functions get api`.
+
+En Vercel, configura `VITE_API_URL` con esa URL y vuelve a desplegar el frontend.
+El frontend elimina automáticamente la barra final de la URL.
+
+Esta API de portafolio no implementa autenticación de sesiones y almacena las
+contraseñas sin hash. No la uses con cuentas ni contraseñas reales.
+
 
 ## Próximas mejoras
 
